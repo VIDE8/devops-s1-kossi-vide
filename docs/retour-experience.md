@@ -2,7 +2,7 @@
 
 ## Difficulté rencontrée
 
-Pendant l'atelier, j'ai fait plusieurs erreurs de saisie dans Git Bash. Un guillemet fermant oublié dans la commande git config a fait afficher des « > » et la commande n'a pas été prise en compte. Plus tard, en voulant aller plus vite, Plus tard, en voulant aller plus vite, j'ai collé plusieurs lignes de commande d'un coup, ce qui a ajouté des caractères invisibles : mon premier commit n'a pas été créé. Dans la partie B, la revue m'a posé un autre problème : mon relecteur a d'abord posté des commentaires génériques, dont une suggestion déjà satisfaite par la charte.
+Pendant l'atelier, j'ai fait plusieurs erreurs de saisie dans Git Bash. Un guillemet fermant oublié dans la commande git config a fait afficher des « > » et la commande n'a pas été prise en compte. Plus tard, en voulant aller plus vite, j'ai collé plusieurs lignes de commande d'un coup, ce qui a ajouté des caractères invisibles : mon premier commit n'a pas été créé. Dans la partie B, la revue m'a posé un autre problème : mon relecteur a d'abord posté des commentaires génériques, dont une suggestion déjà satisfaite par la charte.
 
 ## Méthode de résolution
 
