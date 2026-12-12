@@ -7,6 +7,7 @@
 - fix/nom-court : correction d'un problème.
 - docs/nom-court : modification de documentation seule.
 - Les noms sont en minuscules, sans espace, avec des tirets.
+- Exemples : feature/charte-collaboration, fix/corriger-readme, docs/ajouter-exemples.
 
 ## 2. Règles de commits
 
@@ -23,6 +24,7 @@
 - Les messages de commit sont explicites.
 - Aucune information sensible n'est exposée.
 - Le relecteur laisse au moins un retour écrit avant la fusion.
+- Au moins un pair doit approuver la PR avant la fusion.
 
 ## 4. Traitement des conflits
 
