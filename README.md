@@ -10,9 +10,11 @@ Dépôt de l'activité 1 du cours DevOps : Git collaboratif.
 
 ## Commandes de démarrage
 
-git clone <chemin-du-depot> devops-s1-kossi-vide
+```bash
+git clone https://github.com/VIDE8/devops-s1-kossi-vide.git
 cd devops-s1-kossi-vide
 git log --oneline --decorate
+```
 
 ## Contributeurs
 
